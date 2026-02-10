@@ -8,6 +8,7 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import 'swiper/css/effect-fade';
+import { SheetDemo } from './SheetDemo';
 
 const movies = [
   { id: 1, title: "Atomic Blonde", img: "https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=2070" },
@@ -40,7 +41,8 @@ export default function MovieSlider() {
       
       <nav className="fixed top-0 w-full z-50 flex items-center justify-between px-4 md:px-10 py-4 bg-gradient-to-b from-black/90 to-transparent">
         <div className="flex items-center gap-4 md:gap-10">
-          <Menu className="w-6 h-6 md:hidden cursor-pointer text-gray-300" />
+          {/* <Menu className="w-6 h-6 md:hidden cursor-pointer text-gray-300" /> */}
+          <SheetDemo />
           <h1 className="text-xl md:text-2xl font-bold text-red-600 tracking-tighter">FLICKRIFT</h1>
           <ul className="hidden md:flex gap-6 text-sm text-gray-300">
             <li className="hover:text-white cursor-pointer transition">Home</li>
